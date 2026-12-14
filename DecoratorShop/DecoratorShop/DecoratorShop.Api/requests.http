@@ -1,0 +1,26 @@
+@host = http://localhost:5080
+
+### List products
+GET {{host}}/api/products
+
+### Email only
+POST {{host}}/api/orders
+Content-Type: application/json
+
+{ "items": [ { "productId": 1, "quantity": 1 } ], "channels": ["email"] }
+
+### Email + SMS + Slack  =>  SlackDecorator(SmsDecorator(EmailNotifier))
+POST {{host}}/api/orders
+Content-Type: application/json
+
+{ "items": [ { "productId": 1, "quantity": 1 }, { "productId": 2, "quantity": 2 } ],
+  "channels": ["sms", "slack"] }
+
+### Add Facebook with ONE new class
+POST {{host}}/api/orders
+Content-Type: application/json
+
+{ "items": [ { "productId": 4, "quantity": 1 } ], "channels": ["sms", "facebook", "slack"] }
+
+### Get order
+GET {{host}}/api/orders/1
