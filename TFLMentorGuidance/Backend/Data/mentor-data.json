@@ -1,0 +1,101 @@
+{
+  "Students": [
+    {
+      "Id": 101,
+      "Name": "Rahul",
+      "Status": "active"
+    },
+    {
+      "Id": 102,
+      "Name": "Priya",
+      "Status": "active"
+    },
+    {
+      "Id": 103,
+      "Name": "Amit",
+      "Status": "inactive"
+    }
+  ],
+  "Mentors": [
+    {
+      "Id": 1,
+      "Name": "Ravi",
+      "Status": "active"
+    },
+    {
+      "Id": 2,
+      "Name": "Sneha",
+      "Status": "active"
+    },
+    {
+      "Id": 3,
+      "Name": "Amit Sir",
+      "Status": "inactive"
+    }
+  ],
+  "Assignments": [
+    {
+      "Id": 1,
+      "MentorId": 1,
+      "StudentId": 101,
+      "AssignmentType": "primary",
+      "StartsAt": "2026-12-18T05:44:20.4337316Z",
+      "EndedAt": "2026-12-18T09:33:52.1575383Z",
+      "AssignmentNotes": "xyz\n"
+    },
+    {
+      "Id": 2,
+      "MentorId": 1,
+      "StudentId": 102,
+      "AssignmentType": "primary",
+      "StartsAt": "2026-12-18T05:46:33.8805608Z",
+      "EndedAt": "2026-12-18T09:34:30.4384453Z",
+      "AssignmentNotes": ""
+    },
+    {
+      "Id": 3,
+      "MentorId": 2,
+      "StudentId": 101,
+      "AssignmentType": "primary",
+      "StartsAt": "2026-12-18T09:33:52.1773717Z",
+      "EndedAt": "2026-12-18T09:35:22.0458673Z",
+      "AssignmentNotes": ""
+    },
+    {
+      "Id": 4,
+      "MentorId": 2,
+      "StudentId": 102,
+      "AssignmentType": "primary",
+      "StartsAt": "2026-12-18T09:34:30.438461Z",
+      "EndedAt": null,
+      "AssignmentNotes": ""
+    },
+    {
+      "Id": 5,
+      "MentorId": 1,
+      "StudentId": 101,
+      "AssignmentType": "primary",
+      "StartsAt": "2026-12-18T09:35:22.0458763Z",
+      "EndedAt": "2026-12-18T09:35:30.2884902Z",
+      "AssignmentNotes": ""
+    },
+    {
+      "Id": 6,
+      "MentorId": 2,
+      "StudentId": 101,
+      "AssignmentType": "primary",
+      "StartsAt": "2026-12-18T09:35:30.2885002Z",
+      "EndedAt": "2026-12-18T10:39:05.9345521Z",
+      "AssignmentNotes": ""
+    },
+    {
+      "Id": 7,
+      "MentorId": 1,
+      "StudentId": 101,
+      "AssignmentType": "primary",
+      "StartsAt": "2026-12-18T10:39:05.935749Z",
+      "EndedAt": null,
+      "AssignmentNotes": "I  WANT HIM TO BECOME FULLSTACK DEVELOPER"
+    }
+  ]
+}
